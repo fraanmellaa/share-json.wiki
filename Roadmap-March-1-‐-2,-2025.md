@@ -7,10 +7,10 @@ First of all, thank you all for supporting the project. I'm doing the best to la
 ***
 ## _Saturday, March 1_
 
-* Creating **INTERFACE** to "paste" the json, customize presentation and share button.
-* **LINK GENERATION** on sharing.
-* Setting up **DATABASE** to save all information related to json, customization and link.
-* Dynamic url to **VIEW SHARED JSON** with personalized configuration.
+* Creating **INTERFACE** to "paste" the json, customize presentation and share button. ✅
+* **LINK GENERATION** on sharing. ✅
+* Setting up **DATABASE** to save all information related to json, customization and link. ✅
+* Dynamic url to **VIEW SHARED JSON** with personalized configuration. ✅
 
 ***
 ## _Sunday, March 2_
