@@ -5,7 +5,7 @@
 First of all, thank you all for supporting the project. I'm doing the best to launch this project soon as possible. In this case, I'll show up the roadmap I'll doing for the next two days.
 
 ***
-## _Saturday, March 1_
+## _Saturday, March 1_ --> [**DEPLOYED**](https://sharejson.franmella.dev)
 
 * Creating **INTERFACE** to "paste" the json, customize presentation and share button. ✅
 * **LINK GENERATION** on sharing. ✅
