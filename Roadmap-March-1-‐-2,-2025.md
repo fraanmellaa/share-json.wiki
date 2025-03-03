@@ -13,13 +13,24 @@ First of all, thank you all for supporting the project. I'm doing the best to la
 * Dynamic url to **VIEW SHARED JSON** with personalized configuration. ✅
 
 ***
-## _Sunday, March 2_
+## _~~Sunday, March 2~~_ -> _Monday and Tuesday, March 3 - 4_
 
+* Creating **CRON JOB** to **DELETE JSON** after **TWO DAYS**.
 * Creating **DOCUMENTATION** for **REACT'S COMPONENT**.
 * Creating **EXAMPLES PAGE** with **UI PRESETS** ready to use.
+
+***
+## _Wednesday, March 5_
+
+* Creating **README** for **GITHUB REPOSITORY** and **NPM PACKAGE**
+
+***
+## _Uninterested part_
+
+* Adding the **PROJECTS** to [**MY PORTFOLIO**](https://franmella.dev/en)
 
 ***
 
 One more time, thank you all for supporting. Next steps will be settled soon to continue developing features and improving it. Also, I have in mind create the component for other frameworks (Vue, Astro, etc...)
 
-¡See you soon!
+See you soon!
