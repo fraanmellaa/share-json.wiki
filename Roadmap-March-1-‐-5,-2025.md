@@ -2,7 +2,7 @@
 
 ![Preview Image](https://github.com/fraanmellaa/json-share-next/blob/main/preview.png?raw=true)
 
-First of all, thank you all for supporting the project. I'm doing the best to launch this project soon as possible. In this case, I'll show up the roadmap I'll doing for the next two days.
+First of all, thank you all for supporting the project. I'm doing the best to launch this project soon as possible. In this case, I'll show up the roadmap I'll doing for the next days.
 
 ***
 ## _Saturday, March 1_ --> [**DEPLOYED**](https://sharejson.franmella.dev)
